@@ -11,4 +11,10 @@ Explored multiple serializers for a model.
 
 ***
 INGEST DATA WITH DJANGO REST FRAMEWORK VIEWS 
+Serializers and Views! 
 
+* Utilized request.data for POST requests.
+* Validated data with serializers.
+* Handled exceptions for invalid data.
+* Demonstrated data ingestion and validation process.
+* Emphasized the critical role of serializers and views in Django Rest Framework.
