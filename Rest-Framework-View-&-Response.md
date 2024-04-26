@@ -18,3 +18,7 @@ Serializers and Views!
 * Handled exceptions for invalid data.
 * Demonstrated data ingestion and validation process.
 * Emphasized the critical role of serializers and views in Django Rest Framework.
+
+### Django Rest Framework Generics RetrieveAPIView 
+
+
