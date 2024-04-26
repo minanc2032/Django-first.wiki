@@ -21,4 +21,9 @@ Serializers and Views!
 
 ### Django Rest Framework Generics RetrieveAPIView 
 
+- serialize the data 
+a detail view will get one single item. 
+**primary key**
+
+
 
