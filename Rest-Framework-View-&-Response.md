@@ -37,4 +37,8 @@ Handle data assignments within perform_create using serializer.validated_data.
 
 Different serializers for different user roles (e.g., admin users) and integrating Django signals
 
+## Django Rest Framework Generics ListAPIView & ListCreateAPIView
+
+
+
 
