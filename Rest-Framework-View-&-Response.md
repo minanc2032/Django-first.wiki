@@ -38,6 +38,13 @@ Handle data assignments within perform_create using serializer.validated_data.
 Different serializers for different user roles (e.g., admin users) and integrating Django signals
 
 ## Django Rest Framework Generics ListAPIView & ListCreateAPIView
+ListAPIView - Used to display a list of all instances of a model. generics.ListAPIView. queryset and serializer_class.
+ListCreateAPIView: -  Merges listing and creating functionalities. GET requests (to retrieve data) and POST requests (to create new instances
+Streamlining: Instead of separate views for listing (ListAPIView) and creating (CreateAPIView), ListCreateAPIView
+
+
+### Using Function based Views for Create Retrieve or List 
+
 
 
 
