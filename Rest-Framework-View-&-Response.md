@@ -48,4 +48,7 @@ Streamlining: Instead of separate views for listing (ListAPIView) and creating (
 
 
 
+### Update API View & Destroy API View
+
+
 
