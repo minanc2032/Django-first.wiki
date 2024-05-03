@@ -51,6 +51,16 @@ Streamlining: Instead of separate views for listing (ListAPIView) and creating (
 ### Update API View & Destroy API View
 
 ## UpdateAPIView & DestroyAPIView
+: Introduced as similar to ProductDetailView but utilizing different HTTP methods.
+URLs Setup: Created separate URLs for **updating** and **deleting** products
+Custom Perform Update -  Defined perform_update method to customize the update process
+Instance Manipulation - Used .save() to handle instance changes after updating.
+Update Process Testing: Validated the update functionality with put requests and tested changes.
+HTTP Methods: Utilized PUT for updates and DELETE for removals.
+**CRUD**: Completed CRUD operations: **Create, Retrieve, Update, Delete.**
+
+
+
 
 
 
