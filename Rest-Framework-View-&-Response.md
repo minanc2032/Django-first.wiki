@@ -64,7 +64,11 @@ HTTP Methods: Utilized PUT for updates and DELETE for removals.
 
 **CRUD**: Completed CRUD operations: **Create, Retrieve, Update, Delete.**
 
+### Mixins and Generic API View 
 
+used Product Mix-in view , Django rest framework class based views
+Integration and usage of various mixins 
+modified class to handle POST requests for listing, aligning actions with HTTP methods.
 
 
 
