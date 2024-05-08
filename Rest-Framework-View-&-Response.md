@@ -70,6 +70,15 @@ used Product Mix-in view , Django rest framework class based views
 Integration and usage of various mixins 
 modified class to handle POST requests for listing, aligning actions with HTTP methods.
 
+### Session Authentication & Permisions
+
+generic view
+user authentication 
+403 error vs 405 error 
+custom user permissions 
+token authentication 
+
+### User and Group Permissions with DjangoModelPermissions 
 
 
 
