@@ -80,5 +80,15 @@ token authentication
 
 ### User and Group Permissions with DjangoModelPermissions 
 
+Create Staff User: 
+Register Model: Add Product to admin.
+Incognito Testing: Simulate different user sessions.
+Django Model Permissions: Enables user-specific access controls.
+Add View Permission: Allows user to see, not edit, products.
+Define Staff Editor Group: Group with specific product edit/add rights.
+Assign Group to User: Grants additional permissions via group.
+API Permission Check: Implement Django model permissions in API.
+Modify Permissions: Adjust access rights as needed.
+Custom Permission Need: Essential for refined access control.
 
 
