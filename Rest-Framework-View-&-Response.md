@@ -90,5 +90,8 @@ Assign Group to User: Grants additional permissions via group.
 API Permission Check: Implement Django model permissions in API.
 Modify Permissions: Adjust access rights as needed.
 Custom Permission Need: Essential for refined access control.
+HAD PROBLEMS IMPLEMENTING PRODUCTS IN THE DJANGO SESSION 
+
+## Custom Permissions
 
 
