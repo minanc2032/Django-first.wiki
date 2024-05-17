@@ -100,3 +100,9 @@ HAD PROBLEMS IMPLEMENTING PRODUCTS IN THE DJANGO SESSION
 
 
 ## Token Authentication 
+
+
+
+
+
+## Default Django Rest Framework Settings
