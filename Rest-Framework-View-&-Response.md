@@ -100,6 +100,36 @@ HAD PROBLEMS IMPLEMENTING PRODUCTS IN THE DJANGO SESSION
 
 
 ## Token Authentication 
+Add Token Authentication to Installed Apps:
+
+Update your Django settings to include the rest_framework.authtoken app.
+Run Migrations:
+
+Execute the migrations command to set up the necessary database tables for token management.
+Create Token Generation Endpoint:
+
+Define a URL path for the obtain_auth_token view in your urls.py to allow token generation.
+Integrate Token Authentication in Views:
+
+Modify your API views to include TokenAuthentication in the authentication classes list.
+Client Token Request:
+
+Implement client-side logic to request tokens using the defined endpoint by providing valid user credentials.
+Handle Tokens in Client Requests:
+
+Store the received token and include it in the Authorization header for subsequent requests to protected endpoints.
+Custom Token Authentication:
+
+Optionally, create a custom token authentication class if you need to use a different keyword (like Bearer instead of Token).
+Token Management:
+
+Implement logic to handle token creation, deletion, and potentially token expiration for enhanced security.
+Secure Password Handling:
+
+Use secure methods (e.g., using getpass for password inputs) to avoid exposing raw passwords in your client code.
+Periodical Token Cleanup:
+
+Set up a mechanism (e.g., a cron job or using Celery) to periodically clean up expired or old tokens from the database.
 
 
 
