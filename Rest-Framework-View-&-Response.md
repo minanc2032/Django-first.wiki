@@ -136,3 +136,8 @@ Set up a mechanism (e.g., a cron job or using Celery) to periodically clean up e
 
 
 ## Default Django Rest Framework Settings
+
+
+
+## Using Mixins for Permissions
+
